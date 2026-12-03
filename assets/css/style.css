@@ -53,7 +53,7 @@ img{max-width:100%}
 @media (max-width:560px){.nav-c{display:none}}
 
 /* ---------- FOOTER (shared across the case-study pages) ---------- */
-footer.site{border-top:2px solid var(--ink);background:var(--paper);padding:26px var(--gutter) calc(34px + env(safe-area-inset-bottom,0px));max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--ink-soft)}
+footer.site{border-top:2px solid var(--ink);background:var(--paper);padding:26px max(var(--gutter),calc((100% - 1180px) / 2)) calc(34px + env(safe-area-inset-bottom,0px));max-width:none;margin:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--ink-soft)}
 footer.site span{font-family:var(--serif);font-size:16px;color:var(--ink)}
 footer.site a{text-decoration:none;color:var(--ink-soft);transition:color .2s}
 footer.site a:hover{color:var(--red)}
