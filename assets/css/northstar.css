@@ -114,3 +114,8 @@ p{color:var(--ink-soft);margin-bottom:18px}
 /* Reveal */
 html.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
 html.js .reveal.in{opacity:1;transform:none}
+
+/* Captions and bold highlights */
+.shot figcaption{margin-top:12px;text-align:left;font-family:var(--sans);font-style:normal;font-weight:400;font-size:14px;line-height:1.5;color:var(--ink-soft)}
+strong{font-weight:700;color:var(--ink)}
+.dark strong{color:var(--paper)}

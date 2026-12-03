@@ -76,9 +76,9 @@
 <section class="grey" id="goal">
   <div class="wrap">
     <h2 class="reveal">Project Goal &amp;&nbsp;<em>Scope</em></h2>
-    <p class="reveal">Northstar exists so Deloitte's leadership, partners, MDs, senior client-facing staff, can catch up on any account, current or prospective, without digging through several separate tools first.</p>
+    <p class="reveal">Northstar exists so Deloitte's leadership, partners, MDs, senior client-facing staff, can <strong>catch up on any account</strong>, current or prospective, without digging through several separate tools first.</p>
     <p class="reveal">Because it handles account and deal information and serves a narrow, senior, often less technical audience, most of the work here was about making dense information legible within a fixed design system. Increasingly, it was also about how AI-generated content inside the tool could be trusted, disclosed, and audited rather than taken at face&nbsp;value.</p>
-    <p class="reveal">A locked design system meant new problems had to be solved with existing components, not new ones. That mattered more here than usual, given an older, senior audience where consistency was carrying real usability&nbsp;weight.</p>
+    <p class="reveal">A <strong>locked design system</strong> meant new problems had to be solved with existing components, not new ones. That mattered more here than usual, given an older, senior audience where consistency was carrying real usability&nbsp;weight.</p>
   </div>
 </section>
 
@@ -90,14 +90,14 @@
 
     <div class="sub reveal">
       <h3>Problems</h3>
-      <p>One core reporting area of the platform, spanning 5 sub-sections, had never had a dedicated audit behind it. New requirements kept getting built directly on top of what already existed, without anyone stepping back to look at the section as a whole. The same underlying problems (faint column separators, inconsistent component styling, unexplained icons) showed up repeatedly across different sub-sections, but nobody had documented them the same way&nbsp;twice.</p>
+      <p>One core reporting area of the platform, spanning 5 sub-sections, had <strong>never had a dedicated audit</strong> behind it. New requirements kept getting built directly on top of what already existed, without anyone stepping back to look at the section as a whole. The same underlying problems (faint column separators, inconsistent component styling, unexplained icons) showed up repeatedly across different sub-sections, but nobody had documented them the same way&nbsp;twice.</p>
       <p>Beyond that specific section, the team's sprint cadence relied entirely on organic feedback arriving from leadership through PMs. A quiet stretch between requirements could leave the design team without a clear next thing to work&nbsp;on.</p>
     </div>
 
     <div class="sub reveal">
       <h3>Approach</h3>
-      <p>I ran a full heuristic evaluation of that section end to end, across all 5 sub-sections, documenting every issue with a severity rating, a design-effort and dev-effort estimate, and a status. Where the same underlying problem reappeared in more than one sub-section, low-contrast column separators showed up in nearly every one, I counted it once as a single issue group rather than once per occurrence, so the backlog reflected distinct problems worth fixing rather than the same fix logged five separate times. Combined, that produced 70+ distinct issue groups overall across the 5&nbsp;sub-sections.</p>
-      <p>From those findings, I set up a cadence, twice a week, dedicated specifically to working through audit items, and converted the highest-value findings directly into backlog stories. That way there was always a documented, prioritized set of design work available, even in weeks when the usual PM-to-designer flow didn't generate enough on its own.</p>
+      <p>I ran a full heuristic evaluation of that section end to end, across all 5 sub-sections, documenting every issue with a severity rating, a design-effort and dev-effort estimate, and a status. Where the same underlying problem reappeared in more than one sub-section, low-contrast column separators showed up in nearly every one, I counted it once as a single issue group rather than once per occurrence, so the backlog reflected distinct problems worth fixing rather than the same fix logged five separate times. Combined, that produced <strong>70+ distinct issue groups</strong> overall across the 5&nbsp;sub-sections.</p>
+      <p>From those findings, I set up a cadence, <strong>twice a week</strong>, dedicated specifically to working through audit items, and converted the highest-value findings directly into backlog stories. That way there was always a documented, prioritized set of design work available, even in weeks when the usual PM-to-designer flow didn't generate enough on its own.</p>
     </div>
 
     <div class="sub reveal">
@@ -108,7 +108,13 @@
     </div>
 
     <figure class="shot reveal">
-      <img src="../assets/images/northstar/img-ae17135158.webp" alt="A page from the audit, annotated screens showing issue markers, next to the issue-tracking table with severity, effort, and status columns; peer account names in the table are blurred" loading="lazy">
+      <img src="../assets/images/northstar/img-ae17135158.webp" alt="A page from the audit: a platform screen marked up with red outlines and numbered callouts, with notes on a missing legend for the peach and blue heading tags, an incorrect hover state, text capitalization, and external link icon usage. Names in the table header are blurred." loading="lazy">
+      <figcaption>A snippet from the audit board. Red outlines mark each issue, and the notes cover icon usage, hover states and&nbsp;capitalization.</figcaption>
+    </figure>
+
+    <figure class="shot reveal">
+      <img src="../assets/images/northstar/img-392d08091a.webp" alt="Two colleagues stand at a glass whiteboard looking at pink sticky notes arranged in two groups, labelled 18 and 12" width="1520" height="1013" loading="lazy">
+      <figcaption>Presenting the audit findings to the larger design team during the Hyderabad&nbsp;co-location.</figcaption>
     </figure>
   </div>
 </section>
@@ -121,14 +127,14 @@
 
     <div class="sub reveal">
       <h3>Problems</h3>
-      <p>Two separate internal explorations existed for how admins manage requests to Northstar's underlying data tools: one built around approving incoming requests, one built around managing access already granted. Each solved a real problem, but together they created a fragmented, error-prone editing experience. A live-access toggle could fire immediately with no confirmation, and editing something as basic as a rate limit meant leaving the main screen for a separate modal, while a related data-access toggle lived on a third surface&nbsp;entirely.</p>
-      <p>On top of that, requirements didn't hold still while the story was in progress. Leadership would prototype their own version of a screen using AI tools, land on something that read as visually modern, and then be disappointed when what shipped didn't match, without accounting for the fact that our actual design system, locked to a fixed set of components, made not all of it&nbsp;buildable.</p>
+      <p>Two separate internal explorations existed for how admins manage requests to Northstar's underlying data tools: one built around approving incoming requests, one built around managing access already granted. Each solved a real problem, but together they created a <strong>fragmented, error-prone editing experience</strong>. A live-access toggle could fire immediately with no confirmation, and editing something as basic as a rate limit meant leaving the main screen for a separate modal, while a related data-access toggle lived on a third surface&nbsp;entirely.</p>
+      <p>On top of that, <strong>requirements didn't hold still</strong> while the story was in progress. Leadership would prototype their own version of a screen using AI tools, land on something that read as visually modern, and then be disappointed when what shipped didn't match, without accounting for the fact that our actual design system, locked to a fixed set of components, made not all of it&nbsp;buildable.</p>
     </div>
 
     <div class="sub reveal">
       <h3>Approach</h3>
       <p>I defined every request in the system as one of two types, and let that distinction drive the interface. A <strong>pending</strong> item's primary job is a decision (approve, reject, or request more information), while a <strong>reviewed</strong> item's primary job is management (edit access, adjust limits, suspend, or revoke). Both types open into one consolidated detail screen, not a small modal, containing every editable property for that item, with the original request kept visible as collapsed, read-only reference context&nbsp;underneath.</p>
-      <p>Nothing on that screen takes effect on interaction. Every toggle, dropdown, and field stays as staged, local state until an admin explicitly hits Save, with a clear indicator when there are unsaved changes and an explicit way to discard&nbsp;them.</p>
+      <p>Nothing on that screen takes effect on interaction. Every toggle, dropdown, and field stays as staged, local state until an admin <strong>explicitly hits Save</strong>, with a clear indicator when there are unsaved changes and an explicit way to discard&nbsp;them.</p>
       <p>Where a leadership-prototyped concept didn't fit within our components as they existed, I looked for ways to recombine or restyle what we already had: different arrangements, different use of existing spacing and hierarchy tokens, to get closer to that fresher feel without asking dev to build outside the&nbsp;system.</p>
     </div>
 
@@ -154,13 +160,16 @@
 
     <div class="sub reveal">
       <h3>Problems</h3>
-      <p>The same intake form had to serve two different kinds of requesters: a person requesting access for themselves, and someone requesting access on behalf of an automated application or service account, and only the second case needed a block of technical fields (hosting environment, data classification, technical owner). At seven sections long, there was a real risk a senior requester wouldn't finish it in one&nbsp;sitting.</p>
+      <p>The same intake form had to serve <strong>two different kinds of requesters</strong>: a person requesting access for themselves, and someone requesting access on behalf of an automated application or service account, and only the second case needed a block of technical fields (hosting environment, data classification, technical owner). At seven sections long, there was a real risk a senior requester wouldn't finish it in one&nbsp;sitting.</p>
     </div>
 
     <div class="sub reveal">
       <h3>Approach</h3>
       <p>I built this as a multi-step form with a left-side section nav and a live summary panel that updates as fields are filled in, so a requester always has a sense of where they are and what they've committed to. The application-specific section only renders at all once someone selects &quot;Application / Service Account&quot; over &quot;Human User Access,&quot; rather than showing irrelevant fields to every&nbsp;requester.</p>
-      <p>For the return-to-draft problem, I looked at two approaches: autosave alone, versus autosave paired with an explicit manual &quot;Save for Later&quot; action. I went with both together, not an email-based reminder system. The audience here is a small number of senior, repeat, already-authenticated users, so the natural way back to an unfinished request is just logging back in, not an external nudge. Autosave alone can leave someone wondering whether anything actually saved; a manual button gives that same person the deliberate confirmation that it did, without needing to build and maintain a whole notification layer for a handful of returning&nbsp;users.</p>
+      <p>For the return-to-draft problem, I looked at two approaches: autosave alone, versus autosave paired with an explicit manual &quot;Save for Later&quot; action.</p>
+      <p>
+<strong>I went with both together</strong>, not an email-based reminder system.</p>
+      <p>The audience here is a small number of senior, repeat, already-authenticated users, so the natural way back to an unfinished request is just logging back in, not an external nudge. Autosave alone can leave someone wondering whether anything actually saved; a manual button gives that same person the deliberate confirmation that it did, without needing to build and maintain a whole notification layer for a handful of returning&nbsp;users.</p>
     </div>
 
     <figure class="shot reveal">
@@ -177,12 +186,12 @@
 
     <div class="sub reveal">
       <h3>Problems</h3>
-      <p>Ask Northstar, the platform's AI chatbot, surfaces AI-generated summaries and answers pulled from live account, market, and news data, sitting directly alongside genuinely sensitive, leadership-only information. Different countries this platform operates in also carry different AI-disclosure requirements, which meant the same disclosure pattern couldn't just be a one-off decision made once and&nbsp;forgotten.</p>
+      <p>Ask Northstar, the platform's AI chatbot, surfaces AI-generated summaries and answers pulled from live account, market, and news data, sitting directly alongside genuinely sensitive, leadership-only information. Different countries this platform operates in also carry <strong>different AI-disclosure requirements</strong>, which meant the same disclosure pattern couldn't just be a one-off decision made once and&nbsp;forgotten.</p>
     </div>
 
     <div class="sub reveal">
       <h3>Approach</h3>
-      <p>I designed a disclosure modal shown the first time someone uses the AI-assist feature, stating plainly that outputs are AI-generated and may be inaccurate, with a &quot;don't show this again&quot; option. I paired that with a persistent, inline reminder inside the chat composer itself, so the disclosure didn't disappear entirely once someone dismissed the modal. I also extended the same AI-assist labeling to other places AI-generated content surfaces in the product, exports and the Insights Catalog, to keep one consistent disclosure standard everywhere AI touches the&nbsp;platform.</p>
+      <p>I designed a disclosure modal shown the first time someone uses the AI-assist feature, stating plainly that outputs are AI-generated and may be inaccurate, with a &quot;don't show this again&quot; option. I paired that with a <strong>persistent, inline reminder</strong> inside the chat composer itself, so the disclosure didn't disappear entirely once someone dismissed the modal. I also extended the same AI-assist labeling to other places AI-generated content surfaces in the product, exports and the Insights Catalog, to keep one consistent disclosure standard everywhere AI touches the&nbsp;platform.</p>
       <p>The responsible-use policy itself, and which legal thresholds applied in which country, were defined by the PM and compliance side of the team, not by me. But wherever AI touched a story I owned, I made sure a visible, plain-language disclosure was actually part of the design, and looked for other places in the app where the same pattern should&nbsp;apply.</p>
     </div>
 
@@ -203,8 +212,8 @@
 <section class="dark" id="impact">
   <div class="wrap">
     <h2 class="reveal"><em>Impact</em></h2>
-    <p class="reveal">Northstar isn't a project with a single ship date. I joined it already live, and I'm still on it. The intake form is approved and sitting in the dev backlog; the access control panel is back with leadership for more requirements before it moves forward. The audit format and cadence I set up became a standing practice the team continues to use. The platform itself keeps growing, absorbing more of Deloitte's smaller internal tools as it becomes the intended single source of truth for&nbsp;leadership.</p>
-    <p class="reveal">One pitch worth noting even without screens to show for it: Northstar organizes accounts into portfolios, similar to how a stock-trading app groups holdings. I proposed letting users subscribe to notifications by portfolio instead of one blanket on/off switch, so leadership could control notification volume around what they actually track rather than getting everything or nothing. It landed well and was adopted as a direction, though the flow itself hasn't been designed out&nbsp;yet.</p>
+    <p class="reveal">Northstar isn't a project with a single ship date. I joined it already live, and I'm still on it. <strong>The intake form is approved</strong> and sitting in the dev backlog; the access control panel is back with leadership for more requirements before it moves forward. The audit format and cadence I set up became a <strong>standing practice</strong> the team continues to use. The platform itself keeps growing, absorbing more of Deloitte's smaller internal tools as it becomes the intended single source of truth for&nbsp;leadership.</p>
+    <p class="reveal">One pitch worth noting even without screens to show for it: Northstar organizes accounts into portfolios, similar to how a stock-trading app groups holdings. I proposed letting users subscribe to notifications by portfolio instead of one blanket on/off switch, so leadership could control notification volume around what they actually track rather than getting everything or nothing. It landed well and was <strong>adopted as a direction</strong>, though the flow itself hasn't been designed out&nbsp;yet.</p>
   </div>
 </section>
 

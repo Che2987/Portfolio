@@ -28,8 +28,12 @@ em{font-style:italic}
   box-shadow:0 24px 48px -12px rgba(20,20,15,.2);
 }
 .photo.on-dark .ph{background:var(--dark-card);border-color:var(--dark-card-line);box-shadow:none}
-.photo-caption{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink-soft);margin:18px 0 0;line-height:1.5}
-.photo.on-dark .photo-caption{color:var(--muted-dark)}
+.photo-caption{font-family:var(--sans);font-style:normal;font-weight:400;font-size:14px;line-height:1.5;text-align:left;color:#4A4740;margin:12px 0 0}
+.photo.on-dark .photo-caption{color:#BDB9AE}
+/* Bold highlights: ink on light sections, white on the dark section */
+.sec-block strong{font-weight:700;color:inherit}
+.dark strong{color:#FFFFFF}
+.callout strong{font-weight:inherit}
 
 /* ---------- CONTEXT CARD ---------- */
 .case-context{background:var(--paper);padding:64px 0}

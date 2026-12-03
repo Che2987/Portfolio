@@ -197,3 +197,11 @@ p, h1, h2, h3, .dek, .statement { text-wrap: pretty; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn { transition: none; }
 }
+
+/* Captions and bold highlights */
+strong { font-weight: 700; color: inherit; }
+figure { margin: 0; }
+.caption { margin: 12px 0 0; font-family: var(--sans); font-size: 14px; font-weight: 400; line-height: 1.5; color: var(--ink-soft); text-align: left; }
+.block.dark .caption, .caption-dark { color: var(--muted-dark); }
+.combo.row > .fig-desk { flex: 1 1 300px; max-width: 100%; min-width: 100%; }
+.combo.row .fig-desk img { width: 100%; max-width: 100%; }
